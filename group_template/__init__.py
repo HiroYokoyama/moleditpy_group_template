@@ -34,6 +34,7 @@ PLUGIN_CATEGORY = "Editing"
 PLUGIN_TAGS = ["Utility"]
 PLUGIN_DEPENDENCIES = ["PySide6-Essentials", "rdkit"]
 PLUGIN_SUPPORTED_MOLEDITPY_VERSION = ">=5.0.0, <6.0.0"
+PLUGIN_LICENSE = "LGPL-3.0-or-later"
 PLUGIN_SUPPORTED_PYTHON_VERSION = ">=3.9, <3.15"
 PLUGIN_SUPPORTED_OS = ["Windows", "macOS", "Linux", "WSL"]
 
