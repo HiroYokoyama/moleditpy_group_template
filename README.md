@@ -34,7 +34,7 @@ Your own user templates are untouched — they still replace, exactly as before.
 Download `group_template_<version>.zip` from the
 [latest release](https://github.com/HiroYokoyama/moleditpy_group_template/releases)
 and unzip it into your user plugin directory, or install it from the **Plugin
-Installer** plugin. Restart MoleditPy, or use **Plugins → Reload All Plugins**.
+Installer** plugin. Restart MoleditPy, or click **Reload Plugins** in **Plugins → Plugin Manager...**.
 
 ## Use
 
